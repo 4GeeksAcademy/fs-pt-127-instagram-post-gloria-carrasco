@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: black;
+}
+
+.post {
+    background-color: white;
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+    height: 720px;
+    width: 540px;
+    margin:100px auto
+    
+}
+.post-header {
+    background-color: white;
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    width: 540px;
+    
+
+}
+.post-header-left {
+    display:flex;
+    align-items: center;
+
+}
+
+.post-img {
+    height:500px;
+    width:540px;
+    border: 1px solid blue
+    
+}
+img {
+    height: 500px;
+    width: 540px;
+
+}
+
+.post-footer {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+i {
+    font-size: 25px;
+}
+.post-icon-left {
+   display: flex;
+   align-items: left;
+   justify-content:space-between;
+
+.post-icon-right  {
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+
+
+}  
+   
+}
+.post-body {
+    align-items: center;
+    margin: 15px;
+
+}
+
+.post-body-2 {
+    align-items: center;
+    margin-top: auto;
+}
+
+
